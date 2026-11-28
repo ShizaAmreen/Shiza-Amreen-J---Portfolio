@@ -640,5 +640,3 @@ I hereby declare that all the information provided above is true, complete, and 
 **Last Updated:** November 2026
 
 ---
-
-**Note:** The employment end date of 11 December 2026 is reproduced from the supplied profile. Since it is a future date as of November 2026, please verify whether it should instead be listed as “Present” before publishing.
