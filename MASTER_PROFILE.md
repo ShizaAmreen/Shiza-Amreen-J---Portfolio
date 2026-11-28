@@ -289,28 +289,70 @@ Continuously expanding expertise in AI-assisted engineering, Agentic AI, Model C
 
 ## INTERNSHIPS
 
-### Capgemini Virtual Internship Program – V3 Informatica + Snowflake
+**1. Capgemini Virtual Internship Program - V3 Informatica + Snowflake**
 
-- **Organization:** Capgemini Technology Services India Limited
-- **Mode:** Remote
-- **Duration:** 03 April 2022 – 03 June 2022
-- **Total Duration:** 60 Days
-- **Mentor:** Radhika MohanRaj
-- **Status:** Successfully Completed
-- **Certificate Date:** 10 June 2022
-- **Certificate Authority:** Capgemini Technology Services India Limited
-- **Certificate Reference:** Capgemini/HR/AG
-- **Certificate Signatory:** Arunkumar Gopalakrishnan
-- **Signatory Designation:** Senior Director – Human Resource
-- **Technologies:** Informatica, Snowflake
+Organization: Capgemini Technology Services India Limited
+ Mode: Remote
+ Duration: 03 April 2022 - 03 June 2022
+ Total Duration: 60 Days
+ Mentor: Radhika MohanRaj
+ Status: Successfully Completed
+ Technologies: Informatica, Snowflake
 
-### NLP Internship – Pincore Technologies India Pvt. Ltd.
+Certificate Details
 
-- **Organization:** Pincore Technologies India Pvt. Ltd.
-- **Duration:** 45 Days
-- **Technology:** Natural Language Processing using Python
-- **Project:** Sentiment Analysis
-- **Libraries:** NLTK, spaCy, scikit-learn
+Certificate Date: 10 June 2022
+Certificate Authority: Capgemini Technology Services India Limited
+Certificate Reference: Capgemini/HR/AG
+Certificate Signatory: Arunkumar Gopalakrishnan
+Designation: Senior Director - Human Resource
+
+Internship Summary: Successfully completed a 60-day remote internship on V3 Informatica + Snowflake under the guidance of Radhika MohanRaj. Performance was evaluated as satisfactory by Capgemini Technology Services India Limited.
+
+**2. NLP Internship - Pincore Technologies India Pvt. Ltd.**
+
+Organization: Pincore Technologies India Pvt. Ltd.
+ Division: Pincore Communal (A Subcaudal of Pincore Technologies India Pvt. Ltd.)
+ Institution: Alva's Institute of Engineering and Technology
+ Internship Duration: 08 March 2021 - 21 April 2021
+ Total Duration: 45 Days
+ Certificate ID: PCINTRB210247
+ Certificate Date: 10 May 2021
+
+**Technology: Natural Language Programming using Python**
+
+Internship Summary: Successfully completed internship as part of Bachelor of Engineering curriculum requirements. During the internship period, exposure was provided to various activities in Natural Language Programming using Python. Recognized for being inquisitive, hardworking, and eager to learn.
+
+**3. Pincore Internship - Exploring the Landscape of Natural Language Programming at the Edge of Industrial Automation**
+
+Organization: Pincore Technologies India Pvt. Ltd.
+ Division: Pincore Communal (A Subcaudal of Pincore Technologies India Pvt. Ltd.)
+ Institution: Alva's Institute of Engineering and Technology
+ Duration: Four Weeks
+ Certificate ID: PCINTRB210247
+ Certificate Date: 05 May 2021
+
+**Internship Title: Exploring the Landscape of Natural Language Programming at the Edge of Industrial Automation**
+
+Internship Summary: Successfully completed a four-week internship focused on Natural Language Programming and Industrial Automation concepts. Demonstrated sincerity, dedication, and commitment towards assigned tasks and learning objectives.
+
+**4. TCS iON Remote Internship**
+
+Organization: Tata Consultancy Services (TCS iON)
+ Program: TCS iON Remote Internships - Academic Credits with Industry Mentors
+ Duration: 20 September 2020 - 19 November 2020
+ Total Duration: 45 Hours
+
+**Project Title: Automate Detection of Different Sentiments from Textual Comments and Feedback**
+
+Certificate Details
+
+Certificate ID: 295-10996699-1016
+Certificate Date: 19 November 2020
+Signatory: Mehul Mehta
+Designation: Global Delivery Head - TCS iON, Tata Consultancy Services
+
+Internship Summary: Successfully completed a remote internship project on sentiment analysis and text analytics, focusing on the automated detection of sentiments from textual comments and feedback.
 
 ---
 
